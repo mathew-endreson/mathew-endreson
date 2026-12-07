@@ -15,13 +15,8 @@
 
 ---
 
-### 🚀 About me
 
-- 🏢 Founder of **BluxTech Studio Agency**: software, web apps & digital marketing
-- 📦 Building **Stockly DZ**, inventory management for Algerian businesses
-- 🛒 Working on **Storga**, a multi-tenant COD e-commerce platform
-- 🎓 Master's student in **Networks & Distributed Systems**
-- 🇩🇿 Based in Algeria
+
 
 ---
 
